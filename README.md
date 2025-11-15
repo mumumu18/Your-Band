@@ -1,20 +1,49 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Your Band - Mental Wellness Companion
 
-# Run and deploy your AI Studio app
+This is a Vite-based React application for "Your Band", a mental wellness companion app.
 
-This contains everything you need to run your app locally.
+## Getting Started
 
-View your app in AI Studio: https://ai.studio/apps/drive/1kQfiVx3w5JtBYJyPjUD7dN6wcj85IPIu
+### Prerequisites
 
-## Run Locally
+- Node.js (v18 or newer recommended)
+- `npm`, `yarn`, or `pnpm` package manager
 
-**Prerequisites:**  Node.js
+### Installation
 
+1. Clone the repository.
+2. Install the dependencies:
+   ```bash
+   npm install
+   ```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Environment Variables
+
+Create a `.env.local` file in the root of the project and add your Gemini API key:
+
+```
+VITE_API_KEY=YOUR_GEMINI_API_KEY_HERE
+```
+
+### Running the Development Server
+
+To run the app locally, use the following command:
+
+```bash
+npm run dev
+```
+
+This will start the development server, typically at `http://localhost:5173`.
+
+## Deployment
+
+This project is configured for easy deployment on platforms like Vercel or Netlify.
+
+### Vercel Deployment Steps
+
+1. **Push to Git**: Push your code to a GitHub, GitLab, or Bitbucket repository.
+2. **Import Project**: On the Vercel dashboard, import the Git repository.
+3. **Configure Environment Variable**:
+   - In your Vercel project's settings, go to "Environment Variables".
+   - Add a variable named `VITE_API_KEY` and set its value to your Gemini API key.
+4. **Deploy**: Vercel will automatically detect the Vite configuration and deploy your application.
